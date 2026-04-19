@@ -5,3 +5,5 @@
 .phpunit.result.cache
 /database/database.sqlite
 /.env
+/builds
+/database.sqlite

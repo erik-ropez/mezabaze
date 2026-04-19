@@ -48,5 +48,7 @@ class ScrapeStatusCommand extends Command
 
         $this->info(number_format($downloadedPages) . ' (' . floor($downloadedPages / $totalPages * 100) . '%) pages out of ~' . number_format($totalPages) . ' scraped');
         $this->info(CarbonInterval::seconds($estimatedSeconds)->cascade()->forHumans(['parts' => 2]) . ' estimated to complete at ' . $secondsPerRequest . ' seconds per request');
+
+        $this->info('Memory limit: ' . ini_get('memory_limit'));
     }
 }
